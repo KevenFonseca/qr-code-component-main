@@ -1,0 +1,41 @@
+:root {
+    --white: hsl(0, 0%, 100%);
+    --light-gray: hsl(212, 45%, 89%);
+    --grayish-blue: hsl(216, 15%, 48%);
+    --dark-blue: hsl(218, 44%, 22%);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Outfit', sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.5;
+    color: var(--dark-blue);
+    background-color: var(--light-gray);
+}
+
+.qr-code {
+    background-color: var(--white);
+    max-width: 320px;
+    padding: 16px;
+    border-radius: 16px;
+}
+
+img {
+    width: 100%;
+}
+
+.attribution { 
+    font-size: 0.6875rem; 
+    text-align: center; 
+}
+
+.attribution a { 
+    color: var(--dark-blue);
+}
