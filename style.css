@@ -21,19 +21,46 @@ body {
 }
 
 .qr-code {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.qr-code-container {
     background-color: var(--white);
-    max-width: 320px;
-    padding: 16px;
+    max-width: 300px;
+    padding: 16px; 
     border-radius: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
 }
 
 img {
     width: 100%;
+    border-radius: 16px;
+}
+
+.qr-code-context {
+    text-align: center;
+    padding: 8px;
+}
+
+h1 {
+    font-size: 20px;
+    margin-bottom: 16px;
+    font-weight: 700;
+}
+
+p {
+    color: var(--grayish-blue);
 }
 
 .attribution { 
     font-size: 0.6875rem; 
     text-align: center; 
+    margin-top: 40px;
 }
 
 .attribution a { 
